@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dress Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">FashionHub</h1>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>New Summer Collection 2026</h2>
+        <p>Trendy • Elegant • Stylish</p>
+        <button onclick="shopNow()">Shop Now</button>
+    </section>
+
+    <section id="collection" class="collection">
+        <h2>Our Dresses</h2>
+
+        <div class="products">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1520975922071-90b2e7b2e7d4" alt="Red Dress">
+                <h3>Red Party Dress</h3>
+                <p>$49.99</p>
+                <button onclick="addToCart('Red Party Dress')">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1495121605193-b116b5b09a7e" alt="Floral Dress">
+                <h3>Floral Summer Dress</h3>
+                <p>$39.99</p>
+                <button onclick="addToCart('Floral Summer Dress')">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c" alt="Black Dress">
+                <h3>Elegant Black Dress</h3>
+                <p>$59.99</p>
+                <button onclick="addToCart('Elegant Black Dress')">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Email: fashionhub@email.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 FashionHub | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
